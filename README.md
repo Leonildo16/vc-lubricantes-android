@@ -1,7 +1,17 @@
 # VC Lubricantes Android
 
-Aplicación Android para registrar mantenimientos, generar tarjetas de control de aceite, buscar por placa, eliminar registros con confirmación y exportar el historial.
+Aplicación Android optimizada para celular para:
 
-## APK automático
+- Registrar cambios de aceite y filtros.
+- Generar y compartir tarjetas de control.
+- Buscar y eliminar mantenimientos.
+- Exportar el historial a Excel.
+- Consultar un dashboard de ventas de aceites y filtros.
 
-Cada cambio enviado a `main` ejecuta **Actions → Generar APK**. Al terminar, el APK aparece en **Artifacts** con el nombre `VC-Lubricantes-APK`.
+## Generar el APK
+
+Cada actualización de la rama `main` ejecuta **GitHub Actions**. El APK aparece en:
+
+`Actions → Generar APK → Artifacts → VC-Lubricantes-APK`
+
+También puede compilarse desde Android Studio.
